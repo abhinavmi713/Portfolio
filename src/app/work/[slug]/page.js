@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Benchmarks from "@/components/Benchmarks";
+import BrowserFrame from "@/components/BrowserFrame";
+import ProjectActions from "@/components/ProjectActions";
 import DuplicateDemo from "@/components/DuplicateDemo";
 import FlowWalkthrough from "@/components/FlowWalkthrough";
 import LatencyPanel from "@/components/LatencyPanel";
@@ -35,10 +37,13 @@ export default async function CaseStudy({ params }) {
       <header className="cs-hero">
         <Link className="link-arrow muted" style={{ fontSize: 14 }} href="/#work"><span aria-hidden="true">←</span> All work</Link>
         <div className="kicker" style={{ marginTop: 24 }}>{cs.kicker} · {cs.title}</div>
-        <h1 className="cs-title">{cs.headline}</h1>
-        <p className="cs-lede">{cs.summary}</p>
-        <div className="ctas">
-          <a className="btn btn-solid" href={cs.repo} {...external}>View on GitHub <span className="arr" aria-hidden="true">↗</span></a>
+        <div className="cs-hero-grid">
+          <div>
+            <h1 className="cs-title">{cs.headline}</h1>
+            <p className="cs-lede">{cs.summary}</p>
+            <ProjectActions title={cs.title} live={cs.live} demo={cs.demo} repo={cs.repo} />
+          </div>
+          <BrowserFrame src={cs.shot} alt={cs.shotAlt} url={`${cs.slug} · ${cs.live ? "live" : "demo"}`} priority demo={cs.demo} title={cs.title} className="tilt cs-shot" sizes="(max-width: 1000px) 100vw, 640px" />
         </div>
         <div className="cs-facts">
           {cs.facts.map(([k, v]) => (
@@ -119,6 +124,10 @@ export default async function CaseStudy({ params }) {
           </div>
         </section>
       )}
+      <Link className="next-project spot" href={`/work/${cs.next.slug}`}>
+        <span className="kicker">Next case study</span>
+        <span className="np-title">{cs.next.title} <span aria-hidden="true">→</span></span>
+      </Link>
       <div style={{ height: 96 }} />
     </article>
   );

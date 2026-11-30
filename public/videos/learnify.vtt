@@ -1,0 +1,105 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:15.857
+Learnify — A production-grade e-learning platform: students learn, instructors teach, admins moderate. Everything here runs locally.
+
+2
+00:00:15.857 --> 00:00:28.815
+Search that forgives typos — Elasticsearch powers autocomplete and typo-tolerant search: "javscript" still finds JavaScript.
+
+3
+00:00:28.815 --> 00:00:37.248
+Course page — Curriculum, reviews, instructor and price. Facets filter by category, price and rating.
+
+4
+00:00:37.248 --> 00:00:44.904
+Secure sign-in — 15-minute access tokens with rotating refresh tokens, reuse detection and optional TOTP 2FA.
+
+5
+00:00:44.904 --> 00:00:59.848
+Cart and coupons — Add a course to the cart and apply a coupon. WELCOME20 takes 20% off.
+
+6
+00:00:59.848 --> 00:01:10.113
+Razorpay checkout — Test-mode payment. The server verifies Razorpay's signature, and an idempotency key stops double charges.
+
+7
+00:01:10.113 --> 00:01:23.551
+Free courses — Free courses enroll in one click; paid ones go through checkout. Both land in Enrolled courses.
+
+8
+00:01:23.551 --> 00:01:34.818
+Video player — Progress is tracked per lecture, and playback resumes where you left off.
+
+9
+00:01:34.818 --> 00:01:45.448
+Timestamped notes — Notes are saved at the current point in the video, so you can jump back to them.
+
+10
+00:01:45.448 --> 00:01:51.828
+Mark complete — Finishing the last lecture takes the course to 4 of 4.
+
+11
+00:01:51.828 --> 00:02:01.050
+Live lecture Q&A — Questions and replies appear for everyone in real time over Socket.IO with the Redis adapter.
+
+12
+00:02:01.050 --> 00:02:23.194
+AI study assistant — RAG over the course's own lectures: Gemini embeddings in Qdrant, answers cite the lecture. Waiting for Gemini is sped up.
+
+13
+00:02:23.194 --> 00:02:42.446
+Stays on topic — Questions outside the course are declined, never answered from general knowledge. Retrieval eval: 12/12 hit@6.
+
+14
+00:02:42.446 --> 00:03:01.770
+Quizzes — Answers are graded on the server. The correct options are never sent to the browser.
+
+15
+00:03:01.770 --> 00:03:37.615
+Verifiable certificate — All lectures done and the quiz passed, so a certificate is issued, with a public verification page.
+
+16
+00:03:37.615 --> 00:03:48.692
+Account security — TOTP two-factor login with recovery codes, a session list and "sign out everywhere".
+
+17
+00:03:48.692 --> 00:04:09.037
+Instructor dashboard — Students, income and the enrollment trend for every course.
+
+18
+00:04:09.037 --> 00:04:30.655
+Course builder — Sections, lectures and direct-to-Cloudinary uploads. Publishing sends the course to admin review.
+
+19
+00:04:30.655 --> 00:04:37.092
+Signed webhooks — Instructors subscribe to events. Deliveries are HMAC-signed and retried by the worker.
+
+20
+00:04:37.092 --> 00:04:52.973
+Admin moderation — The admin approves the course, which publishes it and fires course.published to the webhooks.
+
+21
+00:04:52.973 --> 00:04:59.411
+Platform analytics — Students, instructors, enrollments and revenue across the whole platform.
+
+22
+00:04:59.411 --> 00:05:05.847
+Append-only audit log — Sign-ins, security changes and admin actions. Entries can't be edited or deleted.
+
+23
+00:05:05.847 --> 00:05:17.556
+RabbitMQ — A topic exchange with a queue per consumer, retry queues with growing delays and a dead-letter queue each.
+
+24
+00:05:17.556 --> 00:05:35.252
+Distributed tracing — OpenTelemetry traces follow a request through the API and across RabbitMQ, viewed in Jaeger.
+
+25
+00:05:35.252 --> 00:05:47.971
+Metrics — Prometheus scrapes the API's metrics and Grafana charts them, with alert rules alongside.
+
+26
+00:05:47.971 --> 00:05:59.491
+Under the hood — Modular monolith + worker + AI service. 150+ API tests, k6 load tests, GitHub Actions CI publishing Docker images.

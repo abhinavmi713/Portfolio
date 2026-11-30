@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.205
+A support ticket system — Users raise tickets, admins triage and resolve them. Node.js, Express, MongoDB and React.
+
+2
+00:00:07.205 --> 00:00:12.106
+Sign in as a user — JWT in an httpOnly cookie, bcrypt passwords and rate-limited auth. Demo accounts fill the form.
+
+3
+00:00:12.106 --> 00:00:17.114
+User dashboard — Personal stats, a status breakdown and recent tickets.
+
+4
+00:00:17.114 --> 00:00:32.658
+Raise a ticket — Every request is validated with zod on the server before anything is saved.
+
+5
+00:00:32.658 --> 00:00:37.669
+Track progress — The ticket gets a number and a progress tracker. ticket.created fires on the event bus.
+
+6
+00:00:37.669 --> 00:00:49.887
+Admin dashboard — KPIs, average resolution time, a 14-day trend and charts by status, priority and category.
+
+7
+00:00:49.887 --> 00:00:55.567
+Notifications — The new ticket already reached admins as an in-app notification.
+
+8
+00:00:55.567 --> 00:01:05.190
+Search and filter — Search, multi-filter and sort. Filters live in the URL, so a view can be shared.
+
+9
+00:01:05.190 --> 00:01:14.578
+Triage — Assigning and changing status go through a state machine on the server, so invalid moves are rejected.
+
+10
+00:01:14.578 --> 00:01:30.737
+Respond — Each change fires an event. Listeners write the activity log and notify the requester.
+
+11
+00:01:30.737 --> 00:01:41.224
+Real emails — Every event also sends an HTML email. Locally, Mailpit catches them so you can read them.
+
+12
+00:01:41.224 --> 00:01:48.543
+Under the hood — 43 integration tests against real MongoDB, Docker Compose, GitHub Actions CI, deployed on Render.

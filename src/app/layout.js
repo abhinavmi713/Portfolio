@@ -2,6 +2,7 @@ import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Spotlight from "@/components/Spotlight";
 import { site } from "@/data/site";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist", display: "swap" });
@@ -70,6 +71,8 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         <a className="skip" href="#main">Skip to content</a>
+        <div className="grain" aria-hidden="true" />
+        <Spotlight />
         <Header />
         <div className="relative">
           <div className="gridbg" aria-hidden="true" />

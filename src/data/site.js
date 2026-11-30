@@ -20,7 +20,12 @@ export const site = {
     codeforces: "https://codeforces.com/profile/abhinav90",
     leetcode: "https://leetcode.com/u/abhinavmi713/",
     learnify: "https://github.com/abhinavmi713/Learnify",
+    learnifyLive: "https://learnify-abhinav.vercel.app",
     senseCluster: "https://github.com/abhinavmi713/Sense-Cluster",
+    ajaia: "https://github.com/abhinavmi713/ajaia-docs",
+    ajaiaLive: "https://ajaia-docs-two-omega.vercel.app",
+    helpdesk: "https://github.com/abhinavmi713/Support-Ticket-Management-System",
+    helpdeskLive: "https://support-ticket-helpdesk.onrender.com",
   },
 };
 
@@ -72,11 +77,12 @@ export const experience = [
 ];
 
 export const capabilities = [
+  { name: "Languages", tools: ["JavaScript", "TypeScript", "Python", "C++", "SQL"], evidence: "every project here", href: "/#work" },
   { name: "Messaging & events", tools: ["RabbitMQ", "Transactional outbox", "Dead-letter queues", "Sagas", "Idempotency keys", "Socket.IO"], evidence: "Learnify", href: "/work/learnify" },
-  { name: "Data & search", tools: ["MongoDB", "PostgreSQL", "Redis", "Elasticsearch", "pgvector", "Qdrant"], evidence: "Learnify · Innovaccer", href: "/work/learnify" },
+  { name: "Data & search", tools: ["MongoDB", "PostgreSQL", "Prisma", "Redis", "Elasticsearch", "pgvector", "Qdrant"], evidence: "Learnify · Innovaccer · Ajaia Docs", href: "/work/learnify" },
   { name: "Applied AI", tools: ["RAG", "Embeddings", "Sentence-Transformers", "BERT", "Google Gemini", "Semantic search"], evidence: "Sense-Cluster · Learnify", href: "/work/sense-cluster" },
-  { name: "Reliability", tools: ["k6", "OpenTelemetry", "Prometheus", "Grafana", "Jest", "pytest", "GitHub Actions", "Docker"], evidence: "Learnify", href: "/work/learnify" },
-  { name: "Product surface", tools: ["Node.js", "Express", "FastAPI", "React", "Redux Toolkit", "Tailwind CSS"], evidence: "Everything here", href: "/#work" },
+  { name: "Reliability", tools: ["k6", "OpenTelemetry", "Prometheus", "Grafana", "Jest", "Vitest", "pytest", "GitHub Actions", "Docker"], evidence: "Learnify · HelpDesk", href: "/work/learnify" },
+  { name: "Product surface", tools: ["Node.js", "Express", "FastAPI", "React", "Next.js", "TypeScript", "Redux Toolkit", "Tailwind CSS"], evidence: "Everything here", href: "/#work" },
 ];
 
 export const resumeSkills = [
@@ -92,7 +98,7 @@ export const resumeProjects = [
   {
     name: "Learnify: Production-Grade E-Learning Platform",
     dates: "2025 – Present",
-    href: "/work/learnify",
+    href: "https://learnify-abhinav.vercel.app",
     points: [
       "Event-driven system (API, worker, AI microservice) using a transactional outbox + RabbitMQ with retry/dead-letter queues, idempotent consumers and a refund saga",
       "Redis cache with versioned invalidation and stampede protection: 8.5x throughput (141 → 1,207 req/s), avg latency 352 → 41 ms",
@@ -110,6 +116,33 @@ export const resumeProjects = [
       "Prototyped duplicate-question detection with BERT embeddings on Quora Question Pairs (300K+ pairs), reaching 80% accuracy and beating a TF-IDF baseline",
       "Rebuilt as a full-stack Q&A app using all-mpnet-base-v2 and pgvector cosine search over an IVFFlat index",
       "RBAC with an approval workflow, JWT + Argon2 auth and rate limiting; 24 pytest tests, Alembic migrations and GitHub Actions CI",
+    ],
+  },
+  {
+    name: "AlgoVerse: Interactive Algorithm Visualizer",
+    dates: "In progress",
+    href: "/#work",
+    points: [
+      "58 algorithms so far, each a short book with a scrubbable visualizer, clickable dry run, code and complexity analysis",
+      "Tracer engine records each step once, with keyframes every 64 steps so scrubbing is instant; C++, Java and Python code tested against shared vectors",
+    ],
+  },
+  {
+    name: "Ajaia Docs: Collaborative Document Editor",
+    dates: "Nov 2026",
+    href: "https://ajaia-docs-two-omega.vercel.app",
+    points: [
+      "Next.js, TipTap, Prisma and PostgreSQL editor with autosave, .docx/Markdown import and sharing by role",
+      "Server-side access control (401/403/404) covered by 22 unit tests and 19 HTTP access-control checks",
+    ],
+  },
+  {
+    name: "HelpDesk: Support Ticket Management System",
+    dates: "Nov 2026",
+    href: "https://support-ticket-helpdesk.onrender.com",
+    points: [
+      "Node.js, Express, MongoDB and React helpdesk with JWT auth, role-based access and a ticket status state machine",
+      "Event-driven activity log and email notifications, admin analytics dashboard, 43 integration tests, Docker and CI",
     ],
   },
   {
@@ -131,6 +164,11 @@ export const caseStudies = {
     summary:
       "Instructors publish video courses, students buy them, learn, take quizzes and earn verifiable certificates, and an AI assistant answers from the course's own lectures. It began as my internship MVP at Xebia. I rebuilt it as a modular monolith plus a worker and an AI service, coordinated through RabbitMQ.",
     repo: "https://github.com/abhinavmi713/Learnify",
+    live: "https://learnify-abhinav.vercel.app",
+    demo: "learnify",
+    shot: "/images/projects/learnify.webp",
+    shotAlt: "Learnify course page with curriculum, price and enrol buttons",
+    next: { slug: "sense-cluster", title: "Sense-Cluster" },
     facts: [
       ["Stack", "MERN, Redis, RabbitMQ, Elasticsearch, Qdrant, Docker"],
       ["Scope", "Students, instructors, admins"],
@@ -167,6 +205,10 @@ export const caseStudies = {
     summary:
       "An authenticated semantic Q&A application. It started as a research prototype on Quora Question Pairs and became a full-stack app: every question is embedded, compared against existing ones with vector search, and flagged if it's already been asked.",
     repo: "https://github.com/abhinavmi713/Sense-Cluster",
+    demo: "sense-cluster",
+    shot: "/images/projects/sensecluster.webp",
+    shotAlt: "Sense-Cluster showing an existing answer for a reworded question, 90% similar",
+    next: { slug: "learnify", title: "Learnify" },
     facts: [
       ["Stack", "FastAPI, PostgreSQL, pgvector, React"],
       ["Model", "all-mpnet-base-v2"],

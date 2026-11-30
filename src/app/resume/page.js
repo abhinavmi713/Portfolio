@@ -1,4 +1,5 @@
 import Link from "next/link";
+import PrintButton from "@/components/PrintButton";
 import { experience, resumeProjects, resumeSkills, site } from "@/data/site";
 
 export const metadata = {
@@ -11,12 +12,13 @@ const external = { target: "_blank", rel: "noopener noreferrer" };
 
 export default function Resume() {
   return (
-    <div className="cs-hero" style={{ paddingBottom: 96 }}>
+    <div className="cs-hero resume-doc" style={{ paddingBottom: 96 }}>
       <div className="kicker">Résumé</div>
       <h1 className="cs-title">{site.name}</h1>
       <p className="cs-lede">{site.role} · {site.tagline}</p>
       <div className="ctas">
         <a className="btn btn-solid" href={site.resumePdf} download>Download PDF <span className="arr" aria-hidden="true">↓</span></a>
+        <PrintButton />
         <a className="btn btn-ghost" href={site.certificate} {...external}>Innovaccer certificate <span className="arr" aria-hidden="true">↗</span></a>
       </div>
 

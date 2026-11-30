@@ -1,0 +1,33 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.730
+Catching duplicate questions — A semantic Q&A platform: before a question is posted, it's compared by meaning against everything already asked.
+
+2
+00:00:06.730 --> 00:00:20.306
+Three roles — Members ask, contributors answer, admins approve contributors. JWT auth with Argon2 password hashing and rate limiting.
+
+3
+00:00:20.306 --> 00:00:43.208
+Reworded, still caught — Questions are embedded with all-mpnet-base-v2 and matched by cosine similarity in PostgreSQL + pgvector. 90% similar: the existing answer is shown instead.
+
+4
+00:00:43.208 --> 00:01:04.513
+Already asked, not answered yet — A match without an answer points to the open question, so answers don't split across copies.
+
+5
+00:01:04.513 --> 00:01:17.748
+Genuinely new — Below the 0.82 threshold, the question is posted to the community.
+
+6
+00:01:17.748 --> 00:01:40.327
+Contributors answer — Open questions wait on the contributor dashboard. Answering marks the question answered for everyone.
+
+7
+00:01:40.327 --> 00:02:01.844
+Approval workflow — Role-based access: becoming a contributor is a request an admin reviews, not a checkbox.
+
+8
+00:02:01.844 --> 00:02:09.163
+Under the hood — FastAPI · PostgreSQL + pgvector · React. Alembic migrations, pytest on SQLite and PostgreSQL, GitHub Actions CI.

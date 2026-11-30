@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:09.495
+A collaborative editor — Rich text, autosave, file import and sharing, with every permission enforced on the server.
+
+2
+00:00:09.495 --> 00:00:14.342
+Mock sign-in, real session — Pick a demo user. There's no password, but the session is a signed, httpOnly cookie.
+
+3
+00:00:14.342 --> 00:00:21.357
+Owned vs shared — Alice's documents are split into Owned by me and Shared with me, with role badges.
+
+4
+00:00:21.357 --> 00:00:29.399
+Create and name a doc — A new document opens with the title selected. Enter saves it.
+
+5
+00:00:29.399 --> 00:00:41.270
+Rich text with TipTap — Headings, bold, and lists from the toolbar, plus keyboard and Markdown shortcuts.
+
+6
+00:00:41.270 --> 00:00:47.940
+Debounced autosave — The status goes from Unsaved changes to Saving… to All changes saved.
+
+7
+00:00:47.940 --> 00:01:00.174
+Share by role — Alice shares with Bob as a viewer. Only the owner can share, rename or delete.
+
+8
+00:01:00.174 --> 00:01:11.065
+Import a Word file — .docx, .md and .txt files up to 2 MB become editable docs, with headings and lists kept.
+
+9
+00:01:11.065 --> 00:01:28.450
+A viewer's view — Bob sees the doc under Shared with me. His editor is read-only, so typing does nothing.
+
+10
+00:01:28.450 --> 00:01:41.611
+No access, no leak — Carol opens the same link and gets a 404, so the document's existence isn't revealed.
+
+11
+00:01:41.611 --> 00:01:49.950
+Under the hood — Next.js · TipTap · Prisma · PostgreSQL. 22 unit tests and 19 HTTP access-control checks.

@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.190
+AlgoVerse — Interactive algorithm books. Each topic is eight short chapters, from first idea to code and complexity. 65 topics so far.
+
+2
+00:00:08.190 --> 00:00:15.113
+The library — Sorting, graphs, trees, dynamic programming, strings, geometry and operating-system topics, filterable by level and progress.
+
+3
+00:00:15.113 --> 00:00:30.722
+Watch it work — Quick Sort on a real array: pivot, partition and the call stack. The code panel highlights the matching line at every step.
+
+4
+00:00:30.722 --> 00:00:39.041
+Scrub anywhere instantly — The algorithm runs once and records each step, with a keyframe every 64 steps, so any step can be rebuilt immediately.
+
+5
+00:00:39.041 --> 00:00:47.496
+Clickable dry run — Every step as a row of the trace table. Click one and the visualizer, variables and code jump to it.
+
+6
+00:00:47.496 --> 00:01:01.014
+Three languages, one trace — C++, Java and Python, each tested against the same input vectors. Steps share labels, so the highlight lines up in every language.
+
+7
+00:01:01.014 --> 00:01:13.258
+Complexity you can feel — Growth classes side by side, plus the real algorithm measured on growing inputs: comparisons and swaps against n log n and n².
+
+8
+00:01:13.258 --> 00:01:27.603
+Graphs too — Dijkstra's shortest paths: tentative distances, settled nodes and the priority queue, step by step.
+
+9
+00:01:27.603 --> 00:01:39.975
+Shared primitives — Arrays, trees, graphs with queues, DP tables and stacks are reusable scene primitives, so a new topic is mostly its algorithm.
+
+10
+00:01:39.975 --> 00:01:48.619
+Made for long reading — Paper, Midnight, Sepia and Forest themes. Every colour, chart and code highlight comes from theme tokens.
+
+11
+00:01:48.619 --> 00:01:55.932
+Under the hood — Next.js + TypeScript in a Turborepo: engine, scene, layout, renderer and player packages. Vitest and property-based tests, CI.
