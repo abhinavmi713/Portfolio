@@ -114,7 +114,7 @@ export const resumeProjects = [
     href: "/work/sense-cluster",
     points: [
       "Prototyped duplicate-question detection with BERT embeddings on Quora Question Pairs (300K+ pairs), reaching 80% accuracy and beating a TF-IDF baseline",
-      "Rebuilt as a full-stack Q&A app using all-mpnet-base-v2 and pgvector cosine search over an IVFFlat index",
+      "Rebuilt as a full-stack Q&A app: questions are embedded with all-mpnet-base-v2 and matched by exact pgvector cosine search with a tunable threshold",
       "RBAC with an approval workflow, JWT + Argon2 auth and rate limiting; 24 pytest tests, Alembic migrations and GitHub Actions CI",
     ],
   },
@@ -212,12 +212,12 @@ export const caseStudies = {
     facts: [
       ["Stack", "FastAPI, PostgreSQL, pgvector, React"],
       ["Model", "all-mpnet-base-v2"],
-      ["Index", "IVFFlat, cosine search"],
+      ["Search", "Exact pgvector cosine"],
       ["Tests", "24 pytest tests, CI"],
     ],
     decisions: [
       { t: "Prototype first, against a baseline", b: "BERT embeddings with cosine similarity on Quora Question Pairs (300K+ pairs) reached 80% accuracy and beat a TF-IDF baseline, before any product work started." },
-      { t: "pgvector inside PostgreSQL", b: "Questions are matched by cosine search over an IVFFlat index, in the same database as the rest of the application data." },
+      { t: "pgvector inside PostgreSQL", b: "Questions are matched by exact cosine search in pgvector, in the same database as the rest of the application data. An approximate index can come later, once the data is large enough to need one." },
       { t: "A tunable threshold", b: "The duplicate cut-off is a setting rather than a constant, so it can trade missed duplicates against false flags." },
       { t: "Access control with an approval workflow", b: "RBAC with an approval workflow, JWT + Argon2 authentication and rate limiting, with schema changes managed through Alembic migrations." },
     ],
